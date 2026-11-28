@@ -2,7 +2,7 @@
 
 **A 30-60-90 day phase-gated onboarding framework for B2B SaaS support teams.**
 
-Built by [Miguel Cruz](https://mpascualcruz.com) · Training & Enablement · 2026
+Built by [Miguel Cruz](https://mpascualcruz.com) · Case Study #3 · 2026
 
 ---
 
@@ -112,5 +112,8 @@ Support-Onboarding-Program/
 
 ---
 
-*Built by Miguel Cruz · [mpascualcruz.com](https://mpascualcruz.com) · Montreal, QC*
-*Quality & Training · Enablement · AI-Forward SaaS Operations*
+## About
+
+**Miguel Cruz** · Product Support · QA · Enablement · Montreal, QC
+
+[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/mpascualcruz/) · [GitHub](https://github.com/miguelcruz-cs)
